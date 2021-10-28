@@ -6,7 +6,7 @@ Susannah, Carmen, Andrew and Scott
 4 people working from 7:30-1:15; 2 people from 3:15-4:00. Laid out 13 plots before 1:15 and 3 in the last half hour.
 
 ## Plot Layout: 
-We laid out six 3m x 1.75m plots per block (rainout shelter or control). We measured plots relative to the rebar at the top of Jeremy's IPEX chamber as these were a standard reference present in both the shelters and controls. We used a string tied along the bottom poles of the shelters to make a consistent edge to mark 0.46m buffers from the side.
+We laid out six 3m x 1.75m plots per block (rainout shelter or control). We measured plots relative to the rebar at the top of Jeremy's IPEX chamber as these were a standard reference present in both the shelters and controls. We used a string tied along the bottom poles of the shelters to make a consistent edge to mark 0.46m buffers from the side. As control plot corners were not always present, we used the existing rebar near the IPEX chamber to find the midpoint of the plot and measured from there.
 
 Buffer sizes: along the shelter edges, we left a 0.46m buffers the long way (15.24m side); a 0.5m buffer from the top of the shelter (uphill); and a 0.45m buffer between Jeremy's existing plots (IPEX chamber, passive warming treatment). 
 
