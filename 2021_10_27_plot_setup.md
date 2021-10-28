@@ -1,4 +1,7 @@
+## People: 
 Susannah, Carmen, Andrew and Scott
+
+## Total Time: 
 7:30am - 4:00pm
 4 people working from 7:30-1:15; 2 people from 3:30-4:00. Laid out 13 plots before 1:15 and 3 in the last half hour.
 
