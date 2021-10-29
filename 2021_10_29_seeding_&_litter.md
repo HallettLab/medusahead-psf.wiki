@@ -9,3 +9,6 @@ Carmen, Susannah, Andrew
 
 ## Litter Treatment
 We added 500g of litter to plots. One Avena plot got Avena litter and one Medusahead plot got Medusahead litter. We spread the litter around by hand and then covered it with mesh. The 25'x 100' mesh roll ran out after 14 blocks. We used 2 landscape staples in the corners, 2 on the long side, and 1 on the short side to secure the mesh to the ground after pulling it taut. The mesh at the edges of the plots could be a tripping hazard, especially in small walkways. The staples we used bent easily on rocks but worked well enough.
+
+## Notes
+We seeded and added litter to 14 Blocks in 6 hours from 8-2pm. If we had the other 2 Blocks prepped, we could have easily finished the seeding & litter treatments.
