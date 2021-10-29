@@ -12,3 +12,5 @@ We added 500g of litter to plots. One Avena plot got Avena litter and one Medusa
 
 ## Notes
 We seeded and added litter to 14 Blocks in 6 hours from 8-2pm. If we had the other 2 Blocks prepped, we could have easily finished the seeding & litter treatments.
+
+In Block 8, plots 2 & 4: corners were messed up during plot layout and we only realized after seeding. Plot 2 had one corner 0.5m short and Plot 4 had one corner 0.5m too long. We fixed the plot corner layout and raked seeds to cover the corner of plot 2 that was not covered and tried to move any seeds in the aisleway back into Plot 4.
