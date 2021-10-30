@@ -12,5 +12,7 @@ We seeded and added litter to 14 Blocks in 6 hours from 8-2pm. If we had the oth
 
 In Block 8, plots 2 & 4: corners were messed up during plot layout and we only realized after seeding. Plot 2 had one corner 0.5m short and Plot 4 had one corner 0.5m too long. We fixed the plot corner layout and raked seeds to cover the corner of plot 2 that was not covered and tried to move any seeds in the aisleway back into Plot 4.
 
+Blocks 15 & 16 were NOT seeded & litter was not added as Abe ran out of time to scrape them and we ran out of mesh to cover them. We will scrape & seed likely on 11/1 and mesh is ordered & litter will be added when this arrives next week.
+ 
 ## People
 Carmen, Susannah, Andrew, Abe
