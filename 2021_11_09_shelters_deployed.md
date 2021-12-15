@@ -1,0 +1,1 @@
+Rain shelters were first deployed starting on 11/09/2021. I am not 100% certain on this date since I just thought to write this down now, but based on slack messages, I am confident that it was either this date or within a few days (but not earlier than 11/08).
