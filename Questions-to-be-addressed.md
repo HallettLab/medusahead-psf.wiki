@@ -11,11 +11,15 @@ are we happy with the seeding and litter amounts?
 
 are we going to irrigate after germination? continue irrigation if dry?
 
+expectations for length of time needed for prepping site, if scrapping and litter removal of site is necessary? 
+
 ---
 
 # question to be addressed by Jazz/Carmen during field prep
 
 do we want to weigh litter/seed prior to traveling to sfrec? ...ideally at university as time allots 
+
+
 
 
 
