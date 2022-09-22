@@ -19,6 +19,9 @@ expectations for length of time needed for prepping site, if scrapping and litte
 
 do we want to weigh litter/seed prior to traveling to sfrec? ...ideally at university as time allots 
 
+mesh requirements for covering plots ... 
+
+number of landscaping staples needed ... 
 
 
 
