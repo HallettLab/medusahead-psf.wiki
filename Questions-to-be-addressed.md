@@ -1,4 +1,4 @@
-question addressed at 9/22/22 meeting 
+1 question addressed at 9/22/22 meeting 
 
 use of scrapper again this year?
 
@@ -11,7 +11,7 @@ are we happy with the seeding and litter amounts?
 
 ---
 
-question to be addressed by Jazz/Carmen during field prep
+1 question to be addressed by Jazz/Carmen during field prep
 
 do we want to weigh litter/seed prior to traveling to sfrec? ...ideally at university as time allots 
 
