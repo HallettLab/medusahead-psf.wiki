@@ -9,6 +9,8 @@ when to plan travel to sfrec?
 are we happy with the seeding and litter amounts? 
 10g/m2 for seeding and 500g litter per plot
 
+are we going to irrigate after seeding?
+
 ---
 
 # question to be addressed by Jazz/Carmen during field prep
