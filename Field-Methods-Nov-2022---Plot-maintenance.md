@@ -2,7 +2,7 @@ Nov 1-6 2022
 
 # State of Plots
 
-Old growth was senesced and new plants were germinating. It had rained a few times in the last couple of weeks. Just as with last year, there was more growth in the litter treatments than the non-litter treatments. After a stem/seed count, in a ~10x10cm area, I counted the following:
+Old growth was senesced and new plants were germinating. It had rained a few times in the last couple of weeks. Just as with last year, there was more growth in the litter treatments than the non-litter treatments. After a stem/seed count, in a ~10x10cm area, Susannah counted the following:
 
 MHL: 100 seedlings, ~35 seeds
 
