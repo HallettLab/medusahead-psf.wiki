@@ -34,4 +34,4 @@ Netting was then laid over the entire block and nailed down on all corners and a
 
 # Soil Moisture Probes
 
-Soil moisture probes were checked and reinserted to pots if function. Broken ones (average 1.5 per block), were removed from tubing, replaced, and reinserted. Note- there were way more broken ones than anticipated. We should budget more time for dealing with that in the future and may need to buy more. Unless we have another stash somewhere, I think we used most of the spare, functional ones we had.
+Soil moisture probes were checked and reinserted to plots if functioning. Broken ones (average 1.5 per block), were removed from tubing, replaced, and reinserted. Note- there were way more broken ones than anticipated. We should budget more time for dealing with that in the future and may need to buy more. Unless we have another stash somewhere, I think we used most of the spare, functional ones we had.
