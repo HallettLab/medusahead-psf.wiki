@@ -14,11 +14,13 @@ Before we arrived, staff at SFREC weed whacked AV and AVL. This cut stems to abo
 
 Soil moisture probes were removed.
 
-We weed wacked the C plots to cut down all rooted plants. This did not remove Erodium, which was growing along the ground (too small). In Stipa plots, we weed whacked by cut down as many rooted plants as possible while avoiding new Stipa growth. This was a balance, but new Stipa was lower than old plant growth, so for the most part it was possible. Stipa plots are not perfectly clean (at all), but 1) it was impossible to remove all other species, and 2) Stipa germinated poorly last year, so maybe the seeds having something to cling to will help.
+We weed wacked the C plots to cut down all rooted plants. This did not remove Erodium, which was growing along the ground (too small). In Stipa plots, we weed whacked by cut down as many rooted plants as possible while avoiding new Stipa growth. This was a balance, but new Stipa was lower than old plant growth, so for the most part it was possible. Stipa plots are not perfectly clean (at all), but 1) it was impossible to remove all other species, and 2) Stipa germinated poorly last year, so maybe the seeds having something to cling to will help. After weed whacking, Stipa plots were racked to remove loose plant material
 
 MH plots were weed whacked to cut down excess litter from senesced plants while avoiding new Medusahead seedlings. Seedling were about 4in tall, and MH litter is about a foot, so this was easily done. We first raked MH against the direction that it had been blown over to prop it up. This also removed loose litter. We then weed whacked and repeated raking and weed whacking a second time. After racking a third time, nearly all old Medusahead plants were trimmed to about 6-8in and seedlings seemed to be untouched. This removed most loose litter.
 
 We removed the old net over the AVL plots, which also pulled up excess litter.
+
+Control plots were weed whacked and racked
 
 ## Seeding
 
