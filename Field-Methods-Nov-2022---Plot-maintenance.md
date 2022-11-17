@@ -10,7 +10,7 @@ MH: 55 seedlings, ~70 seeds
 
 Before we arrived, staff at SFREC weed whacked AV and AVL. This cut stems to about 4-6in and removed litter.
 
-## Plot Prep
+# Plot Prep
 
 Soil moisture probes were removed.
 
@@ -20,18 +20,18 @@ MH plots were weed whacked to cut down excess litter from senesced plants while 
 
 We removed the old net over the AVL plots, which also pulled up excess litter.
 
-### Seeding
+## Seeding
 
 Pre-weighed seeds were added to all treatment plots. Medusahead seeds were rubbed into the MH and MHL plots, as the plots were dense enough that seeds didn’t easily fall to the ground.
 
-#### Litter
+## Litter
 
 Pre-weighed litter was added to AVL and MHL plots. The pre-weighed amount of Avena litter was fairly sparse and lightly covered the plot. Medusahead litter was spread and rubbed into the standing litter. New, loose litter was in about a 4:1 ratio to standing litter.
 
-##### Netting
+## Netting
 
 Netting was then laid over the entire block and nailed down on all corners and aisles between plots. Because MHL plots still had netting from year 1, we cut out the new netting that covered the MHL plots so all plots had only 1 layer of netting. Because some plots (AVL, MH) had more growth compared to S and C, the net was not flush with the ground across all plots because it was held up by the plants.
 
-###### Soil Moisture Probes
+# Soil Moisture Probes
 
 Soil moisture probes were checked and reinserted to pots if function. Broken ones (average 1.5 per block), were removed from tubing, replaced, and reinserted. Note- there were way more broken ones than anticipated. We should budget more time for dealing with that in the future and may need to buy more. Unless we have another stash somewhere, I think we used most of the spare, functional ones we had.
