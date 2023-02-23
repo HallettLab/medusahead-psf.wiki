@@ -4,7 +4,9 @@ Weed management of PSF plots 2-13 to 2-17
 Assessment of weed presence 
 -
 
-Started with assessment of stipa verse erodium presence in stipa plots. Plots appeared highly variable, concluded variability is too extreme to precede with this species in experiment. Stipa plots will no longer be used. Erodium presence was high throughout the climate change site. Avena liter plots relatively weed free when compared to Avena nonliter. Variability amongst MH and MHL relatively high, when high presence of erodium appeared it was high throughout the block. Control blocks were far from bare. Concluded, weed eating would only remove the surface layer of weed species and they would quickly come back with the next rains. Altered experiment to include erodium baseline. 
+Started with assessment of stipa verse erodium presence in stipa plots. Plots appeared highly variable, concluded variability is too extreme to precede with this species in experiment. Stipa plots will no longer be used. 
+
+Erodium presence was high throughout the climate change site. Avena liter plots relatively weed free when compared to Avena nonliter. Variability amongst MH and MHL relatively high, when high presence of erodium appeared it was high throughout the block. Control blocks were far from bare. Concluded, weed eating would only remove the surface layer of weed species and they would quickly come back with the next rains. Altered experiment to include erodium baseline as control. 
 
 blocks with especially high levels of erodium throughout plots include block 8, 10, 11 and 14
 
