@@ -20,4 +20,10 @@ block 11 appears to have been trampled on in the MHL plot, suspect it may have o
 Weed management
 - 
 
-net removed from all control, AV, MH plots for greater accesses to weeds. Weeded AV plots from each block to weed levels of AVL plots, this was done for 20 to 45 minutes each. Control plots were weeded of MH and AV when present, very difficult to remove all grass weeds, weeded control for 10 to 30 minutes each depended on levels of AV and MH presence. Either MH or MHL plots weeded 30 minutes each depending on which plot has higher levels of erodium, in cases when erodium levels high in both plots, work was separated between Jazz and Kasey to weed both MH and MHL in the block. All avena within MH plots removed, erodium removed to reflect other plots in block. 
+net removed from all control, AV, MH plots for greater accesses to weeds. 
+
+Weeded AV plots from each block to weed levels of AVL plots, this was done for 20 to 45 minutes each.
+
+Control plots were weeded of MH and AV when present, very difficult to remove all grass weeds, weeded control for 10 to 30 minutes each depended on levels of AV and MH presence. 
+
+Either MH or MHL plots weeded 30 minutes each depending on which plot has higher levels of erodium, in cases when erodium levels high in both plots, work was separated between Jazz and Kasey to weed both MH and MHL in the block. All avena within MH plots removed, erodium removed to reflect other plots in block. 
