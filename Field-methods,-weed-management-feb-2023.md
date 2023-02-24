@@ -17,6 +17,11 @@ gopher holes present in blocks 2, 3, 6, 12, and 13
 
 block 11 appears to have been trampled on in the MHL plot, suspect it may have occurred from the atmospheric storm, nearby shelter from block 12 took sidewall damage.  
 
+Tools used
+-
+
+dandelion pullers for forbs, lawn jaws (brand of specific weed pulling pliers) for grasses, pruners
+
 Weed management
 - 
 
