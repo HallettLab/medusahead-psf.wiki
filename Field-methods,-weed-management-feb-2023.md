@@ -28,4 +28,4 @@ Control plots were weeded of MH and AV when present, very difficult to remove al
 
 Either MH or MHL plots weeded 30 minutes each depending on which plot has higher levels of erodium, in cases when erodium levels high in both plots, work was separated between Jazz and Kasey to weed both MH and MHL in the block. All avena within MH plots removed, erodium removed to reflect other plots in block. 
 
-all weeded materials removed from plots placed in garbage bags and removed from site
+all weeded plant material removed from plots placed in garbage bags and removed from site
